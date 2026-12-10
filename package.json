@@ -4,8 +4,8 @@
   "description": "A Node.js API server that converts web URLs to PDF documents using Puppeteer",
   "main": "app.js",
   "scripts": {
-    "start": "node init && node app.js",
-    "dev": "node init && nodemon app.js",
+    "start": "node app.js",
+    "dev": "nodemon app.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [
