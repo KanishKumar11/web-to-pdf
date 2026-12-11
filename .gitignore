@@ -1,6 +1,5 @@
 node_modules/
 
 # env files (re-added after PolinRider cleanup)
-.env
-.env.*
 !.env.example
+config.bat
